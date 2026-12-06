@@ -106,10 +106,6 @@ a:hover{color:var(--ink)}
 .site-footer .fbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.4rem;margin-top:1rem;align-items:center}
 .site-footer .network{display:inline-flex;align-items:center;gap:.45rem}
 /* Network strip on a light footer: darker links than the default (written for dark footers) */
-.site-footer .inf-net a{color:var(--ink);text-decoration-color:rgba(27,36,51,.28)}
-.site-footer .inf-net a:hover{color:var(--indigo);text-decoration-color:currentColor}
-.site-footer .inf-net .inf-net-current{color:var(--ink)}
-.site-footer .inf-net-label{color:var(--muted)}
 .site-footer .inf-legal{margin-top:.9rem}
 .site-footer .inf-legal a{color:var(--ink)}
 
@@ -126,18 +122,3 @@ a:hover{color:var(--ink)}
   .btn{transition:none}
 }
 
-/* Infinitle network strip — shared across the Infinitle sites. */
-.site-footer .inf-net{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:16px;clear:both}
-.site-footer .inf-net-label{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 8px;opacity:.7;font-weight:600;color:inherit}
-.site-footer .inf-net-list{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 0;list-style:none;margin:0;padding:0}
-.site-footer .inf-net-list li{margin:0;padding:0}
-.site-footer .inf-net a,
-.site-footer .inf-net .inf-net-current{display:inline;margin:0 14px 8px 0;padding:0;white-space:nowrap;line-height:1.4;font-size:13.5px;background:none;border:0}
-.site-footer .inf-net a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.35)}
-.site-footer .inf-net a:hover{color:#fff;text-decoration-color:currentColor}
-.site-footer .inf-net .inf-net-current{color:inherit;opacity:.95;font-weight:600;text-decoration:none;cursor:default}
-@media (max-width:640px){
-  .site-footer .inf-net{margin-top:22px;padding-top:14px}
-  .site-footer .inf-net a,
-  .site-footer .inf-net .inf-net-current{margin:0 12px 8px 0;white-space:normal}
-}
