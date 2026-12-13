@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /notrack/
 
 Sitemap: https://polybeing.com/sitemap.xml

@@ -2,12 +2,29 @@
 <html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-0CMFBC0167"></script>
 <script>
+(function(){
+  var mid = 'G-0CMFBC0167';
+  var k = 'infinitle_notrack';
+  try {
+    var q = new URLSearchParams(location.search).get('notrack');
+    if (q === '1') localStorage.setItem(k, '1');
+    if (q === '0') localStorage.removeItem(k);
+    if (localStorage.getItem(k) === '1') {
+      window['ga-disable-' + mid] = true;
+      return;
+    }
+  } catch (e) {}
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + mid;
+  document.head.appendChild(s);
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
   gtag('js', new Date());
-  gtag('config', 'G-0CMFBC0167');
+  gtag('config', mid);
+})();
 </script>
 
 <meta charset="utf-8">
@@ -15,7 +32,8 @@
 <title>Privacy — PolyBeing</title>
 <meta name="description" content="How PolyBeing handles information you send through the contact form.">
 <link rel="canonical" href="https://polybeing.com/privacy.html">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#03040a">
+<meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PolyBeing">
 <meta property="og:title" content="Privacy — PolyBeing">
@@ -36,17 +54,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 
-<script type="application/ld+json" data-inf="website">{"@context":"https://schema.org","@type":"WebSite","name":"PolyBeing.com","url":"https://polybeing.com/","publisher":{"@id":"https://polybeing.com/#organization"}}</script><script type="application/ld+json" data-inf="organization">{"@context":"https://schema.org","@type":"Organization","name":"PolyBeing.com","url":"https://polybeing.com/","logo":"https://polybeing.com/assets/img/logo.png","@id":"https://polybeing.com/#organization"}</script></head>
-<body>
+<script type="application/ld+json" data-inf="website">{"@context":"https://schema.org","@type":"WebSite","name":"PolyBeing.com","url":"https://polybeing.com/","publisher":{"@id":"https://polybeing.com/#organization"}}</script><script type="application/ld+json" data-inf="organization">{"@context":"https://schema.org","@type":"Organization","@id":"https://polybeing.com/#organization","name":"PolyBeing.com","url":"https://polybeing.com/","logo":"https://polybeing.com/assets/img/icon-512.png"}</script></head>
+<body class="sub">
 <a class="skip" href="#main">Skip to content</a>
-<canvas class="bg-net" id="bg-net" width="1200" height="800" aria-hidden="true"></canvas>
-<div class="page">
-<header class="site-header">
+<header class="site-header solid">
   <div class="wrap bar">
-    <a class="brand" href="index.html" aria-label="PolyBeing home">
-      <img src="assets/img/logo.webp" alt="PolyBeing.com" width="220" height="66">
-    </a>
-    <div class="header-cta"><a class="btn" href="contact.html">Contact</a></div>
+    <a class="brand" href="index.html" aria-label="PolyBeing home"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".5" stop-color="#ff9b4a"/><stop offset="1" stop-color="#d46bff"/></linearGradient></defs><ellipse cx="24" cy="25" rx="21" ry="7.5" transform="rotate(-12 24 25)" fill="none" stroke="url(#pbg)" stroke-width="2.4" opacity=".95"/><circle cx="24" cy="24" r="10.5" fill="#000" stroke="#ffe2b4" stroke-width="1.6"/><path d="M13.5 22.5C16 14.5 32 14.2 34.8 22" fill="none" stroke="url(#pbg)" stroke-width="2" stroke-linecap="round"/></svg><span>PolyBeing<b>.com</b></span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html#hub">The hub</a>
+      <a href="index.html#forming">How it forms</a>
+      <a href="index.html#education">Education</a>
+      <a class="btn" href="contact.html">Request an invitation</a>
+    </nav>
   </div>
 </header>
 <main id="main">
@@ -61,16 +80,14 @@
     <p>We use Google Analytics 4, a web analytics service provided by Google, to understand how many people visit this website, which pages they read and how they arrive (for example from search or another site). Google Analytics uses first-party cookies and collects information such as pages viewed, approximate location (country or city), device type and browser. In Google Analytics 4, IP addresses are anonymised by default: Google does not log or store them. We do not use Google Analytics for advertising or to build advertising profiles. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener" target="_blank">Google’s browser add-on for Google Analytics opt-out</a>, or by blocking cookies in your browser settings. We also use Google Search Console, a webmaster tool, to understand how the site appears in Google Search; it does not place cookies on your browser through this website.</p><p>This site does not set advertising cookies. Google Analytics sets analytics cookies (named _ga and _ga_&lt;ID&gt;) as described above. Your browser also sends standard technical data (such as an IP address) to the service that hosts the pages.</p>
     <h2>Contact</h2>
     <p>For a privacy question, please use the <a href="contact.html">contact form</a>.</p>
-    <p class="lede">This page was last updated on 6 December 2026.</p>
+    <p class="lede">This page was last updated on 13 December 2026.</p>
     
   </div>
 </main>
 <footer class="site-footer"><div class="wrap">
-<nav class="inf-legal" aria-label="Legal"><a href="privacy.html">Privacy</a><span aria-hidden="true"> · </span><a href="contact.html">Contact</a></nav>
 <div class="fbar">
   <span>© PolyBeing</span>
+  <nav aria-label="Footer"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
 </div>
 </div></footer>
-</div>
-<script src="assets/js/bg.js"></script>
 </body></html>

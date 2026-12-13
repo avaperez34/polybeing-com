@@ -1,7 +1,5 @@
 # PolyBeing.com
 
-Coming soon. Solutions for AI and superintelligence (SI) safety and governance.
-
-We partner with advanced scientific labs; details of those partnerships are under NDA.
+A next-generation AI and deep-tech hub is forming in the Gulf.
 
 This repository is deployed to GitHub Pages.

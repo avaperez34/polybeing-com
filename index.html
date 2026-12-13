@@ -2,31 +2,49 @@
 <html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-0CMFBC0167"></script>
 <script>
+(function(){
+  var mid = 'G-0CMFBC0167';
+  var k = 'infinitle_notrack';
+  try {
+    var q = new URLSearchParams(location.search).get('notrack');
+    if (q === '1') localStorage.setItem(k, '1');
+    if (q === '0') localStorage.removeItem(k);
+    if (localStorage.getItem(k) === '1') {
+      window['ga-disable-' + mid] = true;
+      return;
+    }
+  } catch (e) {}
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + mid;
+  document.head.appendChild(s);
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
   gtag('js', new Date());
-  gtag('config', 'G-0CMFBC0167');
+  gtag('config', mid);
+})();
 </script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PolyBeing — AI and superintelligence safety, coming soon</title>
-<meta name="description" content="PolyBeing is building solutions for AI and superintelligence (SI) safety and governance. We partner with advanced scientific labs. Partnership details are under NDA. Coming soon.">
+<title>PolyBeing — a next-generation AI and deep-tech hub is forming in the Gulf</title>
+<meta name="description" content="PolyBeing is a next-generation AI and deep-tech hub taking shape in the Gulf, bringing sovereign partners, engineers and educators together to build what the region needs, in real time.">
 <link rel="canonical" href="https://polybeing.com/">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#03040a">
+<meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PolyBeing">
-<meta property="og:title" content="PolyBeing — AI and superintelligence safety, coming soon">
-<meta property="og:description" content="PolyBeing is building solutions for AI and superintelligence (SI) safety and governance. We partner with advanced scientific labs. Partnership details are under NDA. Coming soon.">
+<meta property="og:title" content="PolyBeing — a next-generation AI and deep-tech hub is forming in the Gulf">
+<meta property="og:description" content="PolyBeing is a next-generation AI and deep-tech hub taking shape in the Gulf, bringing sovereign partners, engineers and educators together to build what the region needs, in real time.">
 <meta property="og:url" content="https://polybeing.com/">
 <meta property="og:image" content="https://polybeing.com/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PolyBeing — AI and superintelligence safety, coming soon">
-<meta name="twitter:description" content="PolyBeing is building solutions for AI and superintelligence (SI) safety and governance. We partner with advanced scientific labs. Partnership details are under NDA. Coming soon.">
+<meta name="twitter:title" content="PolyBeing — a next-generation AI and deep-tech hub is forming in the Gulf">
+<meta name="twitter:description" content="PolyBeing is a next-generation AI and deep-tech hub taking shape in the Gulf, bringing sovereign partners, engineers and educators together to build what the region needs, in real time.">
 <meta name="twitter:image" content="https://polybeing.com/assets/img/og.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -36,75 +54,107 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 
-<script type="application/ld+json" data-inf="website">{"@context":"https://schema.org","@type":"WebSite","name":"PolyBeing.com","url":"https://polybeing.com/","publisher":{"@id":"https://polybeing.com/#organization"}}</script><script type="application/ld+json" data-inf="organization">{"@context":"https://schema.org","@type":"Organization","name":"PolyBeing.com","url":"https://polybeing.com/","logo":"https://polybeing.com/assets/img/logo.png","@id":"https://polybeing.com/#organization"}</script></head>
+<script type="application/ld+json" data-inf="website">{"@context":"https://schema.org","@type":"WebSite","name":"PolyBeing.com","url":"https://polybeing.com/","publisher":{"@id":"https://polybeing.com/#organization"}}</script><script type="application/ld+json" data-inf="organization">{"@context":"https://schema.org","@type":"Organization","@id":"https://polybeing.com/#organization","name":"PolyBeing.com","url":"https://polybeing.com/","logo":"https://polybeing.com/assets/img/icon-512.png"}</script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<canvas class="bg-net" id="bg-net" width="1200" height="800" aria-hidden="true"></canvas>
-<div class="page">
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="PolyBeing home">
-      <img src="assets/img/logo.webp" alt="PolyBeing.com" width="220" height="66">
-    </a>
-    <div class="header-cta"><a class="btn" href="#contact">Contact</a></div>
+    <a class="brand" href="#top" aria-label="PolyBeing home"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".5" stop-color="#ff9b4a"/><stop offset="1" stop-color="#d46bff"/></linearGradient></defs><ellipse cx="24" cy="25" rx="21" ry="7.5" transform="rotate(-12 24 25)" fill="none" stroke="url(#pbg)" stroke-width="2.4" opacity=".95"/><circle cx="24" cy="24" r="10.5" fill="#000" stroke="#ffe2b4" stroke-width="1.6"/><path d="M13.5 22.5C16 14.5 32 14.2 34.8 22" fill="none" stroke="url(#pbg)" stroke-width="2" stroke-linecap="round"/></svg><span>PolyBeing<b>.com</b></span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#hub">The hub</a>
+      <a href="#forming">How it forms</a>
+      <a href="#education">Education</a>
+      <a class="btn" href="#contact">Request an invitation</a>
+    </nav>
   </div>
 </header>
 <main id="main">
   <section class="hero" id="top">
-    <div class="hero-banner wrap-wide">
-      <img src="assets/img/banner.webp" alt="PolyBeing.com — low-poly network mark and wordmark" width="1600" height="595">
-    </div>
-    <div class="wrap">
-      <p class="eyebrow">Coming soon</p>
-      <h1>Solutions for AI and superintelligence safety and governance</h1>
-      <p class="lead">PolyBeing is in development. We build solutions for AI and superintelligence (SI) safety and governance, and we partner with advanced scientific labs. Details of those partnerships are under NDA.</p>
-      <a class="btn" href="#contact">Get in touch</a>
+    <div class="hero-stick">
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <canvas id="bh" aria-hidden="true"></canvas>
+      <div class="hero-vig"></div>
+      <div class="hero-fade"></div>
+      <div class="hero-copy">
+        <span class="chip"><i></i>Now gathering founding partners</span>
+        <h1>Something is <span class="grad">forming.</span></h1>
+        <p class="lead">PolyBeing is a next-generation AI and deep-tech hub taking shape in the Gulf, where sovereign partners, engineers and educators converge to build what the region needs, in real time.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Request an invitation</a>
+          <a class="btn ghost" href="#hub">Enter the hub</a>
+        </div>
+      </div>
+      <div class="cue" aria-hidden="true">Scroll</div>
     </div>
   </section>
 
-  <section class="section" id="focus">
-    <div class="wrap">
-      <p class="kicker">In development</p>
-      <h2>Where we will focus</h2>
-      <p class="intro">These are the areas PolyBeing is preparing to work in. Nothing here is a claim about work already published or about any named partner.</p>
-      <div class="grid-3">
-        <article class="card teal">
-          <div class="icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8 12.5 11 15.5 16.5 9"/></svg></div>
-          <span class="soon-tag">Upcoming</span>
-          <h3>Alignment and safety evaluation</h3>
-          <p>Methods for testing, understanding and evaluating advanced AI systems, including risks that emerge as capabilities grow.</p>
-        </article>
-        <article class="card coral">
-          <div class="icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16M6 9V19M18 9V19M4 19h16M12 5 20 9 4 9Z"/></svg></div>
-          <span class="soon-tag">Upcoming</span>
-          <h3>Governance and policy frameworks</h3>
-          <p>Practical frameworks to help institutions govern the development and use of advanced AI and superintelligence.</p>
-        </article>
-        <article class="card amber">
-          <div class="icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4.2 2.9 7.8 7 8.7 4.1-.9 7-4.5 7-8.7V6l-7-3Z"/><path d="M12 11v3"/></svg></div>
-          <span class="soon-tag">Upcoming</span>
-          <h3>Secure deployment and oversight</h3>
-          <p>Approaches to secure deployment, monitoring and oversight so powerful systems can be introduced with care.</p>
-        </article>
+  <section class="section" id="hub">
+    <div class="wrap gravity">
+      <div class="rv">
+        <div class="orbit" role="img" aria-label="Four forces orbiting one hub: sovereign partners, engineering, education and safe AI">
+          <div class="ringline" style="inset:20%"></div><div class="ringline" style="inset:9%"></div><div class="ringline" style="inset:5%"></div>
+          <div class="core"></div>
+          <div class="ring" style="inset:20%;--d:46s;--a:20deg"><div class="node"><span style="--c:#ffb36b">Sovereign</span></div></div>
+          <div class="ring" style="inset:9%;--d:62s;--a:140deg"><div class="node"><span style="--c:#62e6ff">Engineering</span></div></div>
+          <div class="ring" style="inset:5%;--d:78s;--a:250deg"><div class="node"><span style="--c:#d46bff">Education</span></div></div>
+          <div class="ring" style="inset:9%;--d:62s;--a:320deg"><div class="node"><span style="--c:#8fa6ff">Safe AI</span></div></div>
+        </div>
+      </div>
+      <div>
+        <p class="kicker rv">The gravity well</p>
+        <h2 class="rv d1">Four forces, <span class="grad">one hub.</span></h2>
+        <p class="intro rv d2">Talent, trust, knowledge and safety pull toward the same point. PolyBeing is where they meet.</p>
+        <div class="pillars">
+          <article class="pillar rv d1" style="--c:#ffb36b"><h3><i></i>Sovereign partnerships</h3><p>Built locally, owned locally. A hub shaped with regional partners, for the region.</p></article>
+          <article class="pillar rv d2" style="--c:#62e6ff"><h3><i></i>An engineering bench</h3><p>Deep engineering talent across AI, superintelligence, software and hardware, ready to build in real time.</p></article>
+          <article class="pillar rv d3" style="--c:#d46bff"><h3><i></i>Education and talent</h3><p>Schools, universities and academies feeding the next generation of builders.</p></article>
+          <article class="pillar rv d3" style="--c:#8fa6ff"><h3><i></i>Safe and governed AI</h3><p>Safety and governance by design, alongside advanced scientific labs. Details remain private.</p></article>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section partners" id="partners">
+  <section class="section alt" id="forming">
     <div class="wrap">
-      <div class="panel">
-        <p class="kicker">Collaboration</p>
-        <h2>Partnering with advanced scientific labs</h2>
-        <p>We work with advanced scientific labs on AI and superintelligence safety and governance. The details of those partnerships are under non-disclosure agreements and are not listed here.</p>
+      <div class="center">
+        <p class="kicker rv">How it forms</p>
+        <h2 class="rv d1">From signal to <span class="grad">structure.</span></h2>
+        <p class="intro rv d2">We do not start with a product list. We start with what the region needs, and build toward it, in the open and on the ground.</p>
+      </div>
+      <div class="steps">
+        <div class="step rv"><div class="n">01</div><h3>Listen</h3><p>Start with real demand: what governments, institutions and industries in the region actually need.</p></div>
+        <div class="step rv d1"><div class="n">02</div><h3>Converge</h3><p>Bring sovereign partners, engineers and educators into one place, around one purpose.</p></div>
+        <div class="step rv d2"><div class="n">03</div><h3>Build in real time</h3><p>Develop the hub and its first products alongside the people who will use them.</p></div>
+        <div class="step rv d3"><div class="n">04</div><h3>Stay and compound</h3><p>Local capability that grows over time, with local ownership at its core.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="edu rv">
+        <div>
+          <p class="kicker">Education and talent</p>
+          <h2>The next generation <span class="grad">builds here.</span></h2>
+          <p>We want to work with schools, universities and academies: applied projects, hands-on programmes and a clear path from classroom to hub.</p>
+          <p>If you teach, lead or shape an institution and want to be part of this from the start, we would like to hear from you.</p>
+          <a class="btn" href="#contact">Start a conversation</a>
+        </div>
+        <div class="tags" aria-label="Who we want to work with">
+          <span>Schools</span><span>Universities</span><span>Academies</span><span>Research centres</span><span>Training partners</span><span>Student builders</span>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section contact" id="contact">
-    <div class="wrap box">
-      <p class="kicker">Contact</p>
-      <h2>Say hello, or ask to be notified</h2>
-      <p class="lede">Leave a message and we will reply to the email address you enter. You can also ask to be notified when PolyBeing launches.</p>
+    <div class="wrap">
+      <div class="center">
+        <p class="kicker rv">Join early</p>
+        <h2 class="rv d1">Request an <span class="grad">invitation.</span></h2>
+      </div>
+      <div class="box rv d2">
+        <p class="lede">Founding partners, institutions, educators and engineers: tell us a little about yourself and we will reply personally.</p>
 <form id="inf-contact" class="inf-contact" method="POST" action="https://formsubmit.co/f742e86f1696e33f5082bdb51683e17e" novalidate>
   <div class="inf-honey" aria-hidden="true">
     <label>Website <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
@@ -122,16 +172,18 @@
   <div class="field">
     <label for="inf-c-subject">Subject</label>
     <select id="inf-c-subject" name="subject" required>
-      <option value="General">General</option>
-<option value="Notify me when PolyBeing launches">Notify me when PolyBeing launches</option>
-<option value="Partnerships">Partnerships</option>
+      <option value="Invitation request">Invitation request</option>
+<option value="Founding partnership">Founding partnership</option>
+<option value="Education and academia">Education and academia</option>
+<option value="Engineering collaboration">Engineering collaboration</option>
+<option value="General">General</option>
     </select>
   </div>
   <div class="field">
     <label for="inf-c-message">Message</label>
-    <textarea id="inf-c-message" name="message" required maxlength="8000" placeholder="How can we help?"></textarea>
+    <textarea id="inf-c-message" name="message" required maxlength="8000" placeholder="Tell us about you or your institution, and what you would like to explore."></textarea>
   </div>
-  <button class="inf-contact-btn" type="submit">Send message</button>
+  <button class="inf-contact-btn" type="submit">Send request</button>
 </form>
 <div class="inf-contact-thanks" hidden role="status"></div>
 <div class="inf-contact-error" hidden role="alert"></div>
@@ -192,15 +244,15 @@
   });
 })();
 </script>
+      </div>
     </div>
   </section>
 </main>
 <footer class="site-footer"><div class="wrap">
-<nav class="inf-legal" aria-label="Legal"><a href="privacy.html">Privacy</a><span aria-hidden="true"> · </span><a href="contact.html">Contact</a></nav>
 <div class="fbar">
   <span>© PolyBeing</span>
+  <nav aria-label="Footer"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
 </div>
 </div></footer>
-</div>
-<script src="assets/js/bg.js"></script>
+<script src="assets/js/hero.js"></script>
 </body></html>
